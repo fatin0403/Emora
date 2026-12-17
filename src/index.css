@@ -1,22 +1,18 @@
 @import "tailwindcss";
 :root {
-  --text: #1dd32f;
-  --text-h: #08060d;
-  --bg: #fcf7f7;
-  --border: #1ddf44;
-  --social-bg: rgba(244, 243, 236, 0.5);
+  --border: #f7f7f7;
+  --social-bg: rgb(223, 197, 28);
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;
   color-scheme: light;
   color: var(--text);
-  background: var(--bg);
+  background: rgb(255, 255, 255); /*colour when refresh bbrp seconds*/
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -44,27 +40,41 @@ body {
   box-sizing: border-box;
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
+h1i { /*page depan log in*/
+  font-family:serif;
   font-weight: 500;
-  color: var(--text-h);
-}
+  color: rgb(244, 244, 244);
+  font-size: 45px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
 
-h1 {
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h1 { /*welcome back*/
+  font-family:(serif);
+  font-weight: 500;
+  color: rgb(19, 3, 3);
   font-size: 56px;
   letter-spacing: -1.68px;
   margin: 32px 0;
+
   @media (max-width: 1024px) {
     font-size: 36px;
     margin: 20px 0;
   }
 }
 h2 {
+  font-family: system-ui, 'Segoe UI', Roboto, Georgia, sans-serif;
+  font-weight: 500;
+  color: black;
   font-size: 24px;
   line-height: 118%;
   letter-spacing: -0.24px;
   margin: 0 0 8px;
+
   @media (max-width: 1024px) {
     font-size: 20px;
   }

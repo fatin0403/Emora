@@ -306,17 +306,16 @@ const WELLBEING_RESOURCES = [
   {
     id: 'res-nh-1',
     category: 'NEGATIVE-HIGH',
-    subType: 'Guided breathing exercises',
-    title: '4-7-8 Paced Breathing Guide',
-    description: 'A rhythmic breathing pattern featuring an extended exhale to slow rapid pacing.',
-    duration: '4 mins',
-    actionType: 'video',
-    externalUrl: 'https://www.youtube.com/results?search_query=4+7+8+guided+breathing+exercise',
-    accentGradient: 'from-rose-400 to-pink-600',
+    subType: 'Progressive muscle relaxation',
+    title: 'Seated Tension & Release Sequence',
+    description: 'Targeted muscle contraction and release for neck, shoulders, and hands.',
+    duration: '7 mins',
+    actionType: 'activity',
+    accentGradient: 'from-pink-500 to-rose-600',
     instructions: [
-      'Empty your lungs completely with a soft sigh.',
-      'Inhale quietly through your nose for 4 seconds.',
-      'Hold the breath for 7 seconds, then exhale steadily through your mouth for 8 seconds. Repeat 4 cycles.'
+      'Sit with both feet flat on the floor and hands resting on your thighs.',
+      'Tighten the muscles in your hands and forearms for 5 seconds, then let go completely for 10 seconds.',
+      'Repeat the same 5-second tension and 10-second release with your shoulders and forehead.'
     ]
   },
   {
@@ -337,22 +336,23 @@ const WELLBEING_RESOURCES = [
   {
     id: 'res-nh-3',
     category: 'NEGATIVE-HIGH',
-    subType: 'Progressive muscle relaxation',
-    title: 'Seated Tension & Release Sequence',
-    description: 'Targeted muscle contraction and release for neck, shoulders, and hands.',
-    duration: '7 mins',
-    actionType: 'activity',
-    accentGradient: 'from-pink-500 to-rose-600',
+    subType: 'Guided breathing exercises',
+    title: '4-7-8 Paced Breathing Guide',
+    description: 'A rhythmic breathing pattern featuring an extended exhale to slow rapid pacing.',
+    duration: '4 mins',
+    actionType: 'video',
+    externalUrl: 'https://www.youtube.com/results?search_query=4+7+8+guided+breathing+exercise',
+    accentGradient: 'from-rose-400 to-pink-600',
     instructions: [
-      'Sit with both feet flat on the floor and hands resting on your thighs.',
-      'Tighten the muscles in your hands and forearms for 5 seconds, then let go completely for 10 seconds.',
-      'Repeat the same 5-second tension and 10-second release with your shoulders and forehead.'
+      'Empty your lungs completely with a soft sigh.',
+      'Inhale quietly through your nose for 4 seconds.',
+      'Hold the breath for 7 seconds, then exhale steadily through your mouth for 8 seconds. Repeat 4 cycles.'
     ]
   },
 
   // Negative-Low
   {
-    id: 'res-nl-3',
+    id: 'res-nl-1',
     category: 'NEGATIVE-LOW',
     subType: 'Simple creative activities',
     title: 'Continuous-Line Contour Sketching',
@@ -365,7 +365,40 @@ const WELLBEING_RESOURCES = [
       'Place your pen on paper and draw its outline without lifting the pen or looking down often.',
       'Focus purely on observing shapes rather than creating a finished artwork.'
     ]
-  }
+  },
+  {
+    id: 'res-nl-3',
+    category: 'NEGATIVE-LOW',
+    subType: 'Gratitude journaling',
+    title: '3-Minute Gratitude Journaling',
+    description: 'A short reflection activity that encourages users to recognise small positive moments in their daily lives.',
+    duration: '3 mins',
+    actionType: 'activity',
+    accentGradient: 'from-blue-400 to-indigo-500',
+    instructions: [
+      'Find a comfortable position and take a moment to relax.',
+      'Think of three small things that made you feel grateful today.',
+      'Write them down in a notebook or reflect on why these moments matter to you.',
+      'End by identifying one small thing you look forward to tomorrow.'
+    ]
+  },
+  {
+    id: 'res-nl-2',
+    category: 'NEGATIVE-LOW',
+    subType: 'Positive affirmations',
+    title: '5-Minute Nature Relaxation',
+    description: 'A calming video combining peaceful nature visuals, gentle background music and positive affirmations to help improve mood.',
+    duration: '5 mins',
+    actionType: 'video',
+    externalUrl: 'https://www.youtube.com/results?search_query=5+minute+positive+affirmations+calming+nature+video',
+    accentGradient: 'from-sky-400 to-blue-600',
+    instructions: [
+      'Find a comfortable and quiet place.',
+      'Play the video and focus on the peaceful nature visuals.',
+      'Listen to the positive affirmations and take slow, natural breaths.',
+      'Allow yourself to relax without pressuring yourself to feel happy immediately.'
+    ]
+  },
 ];
 
 // ============================================================================
@@ -907,12 +940,11 @@ function AuthScreen({ onAuthenticated }) {
               <Sparkles className="w-3.5 h-3.5" />
               Valence–Arousal Emotional Awareness
             </span>
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
-              Understand your emotional state through EEG brainwaves.
-            </h1>
+            <h1i className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+              UNDERSTAND YOUR EMOTIONS. IMPROVE YOUR WELLBEING.
+            </h1i>
             <p className="text-sm text-indigo-100 leading-relaxed">
-              Sign in to connect your Muse 2 headband, watch the Valence–Arousal Model guide,
-              record live 4-channel EEG sessions, and track your weekly emotional patterns.
+              Gain insights into your emotional state, discover your patterns, and nurture your emotional wellbeing with EMORA.
             </p>
           </div>
         </div>
@@ -1068,7 +1100,7 @@ function AuthScreen({ onAuthenticated }) {
               type="submit"
               className="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-xs transition-all cursor-pointer mt-2"
             >
-              {authMode === 'login' ? 'Log In to Emora' : 'Create Account & Continue'}
+              {authMode === 'login' ? 'Log In' : 'Create Account & Continue'}
             </button>
           </form>
 
